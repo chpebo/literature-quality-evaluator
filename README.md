@@ -1,4 +1,5 @@
 # Literature Quality Evaluator
+n[中文版](README_CN.md)
 
 A skill for Claude that evaluates the authority, credibility, and scholarly value of academic literature sources across multiple dimensions. Designed for researchers working across disciplines — humanities, social sciences, STEM, and computational/interdisciplinary fields.
 
